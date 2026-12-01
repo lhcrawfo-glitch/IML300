@@ -220,7 +220,30 @@ footer a:hover {
   color: var(--white);
 }
 
-/* ---------- Back-to-top button ---------- */
+.footer-top-btn {
+  display: block;
+  margin: 18px auto 0;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--red-deeper);
+  background: var(--orange);
+  border: 3px solid var(--white);
+  padding: 10px 22px;
+  cursor: pointer;
+  box-shadow: 4px 4px 0 var(--red-mid);
+  transform: rotate(-2deg);
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.footer-top-btn:hover {
+  background: var(--white);
+  color: var(--black);
+  transform: rotate(-2deg) translateY(-3px);
+}
+
+/* ---------- Floating back-to-top button ---------- */
 
 #back-to-top {
   position: fixed;
@@ -253,7 +276,6 @@ footer a:hover {
   background: var(--white);
   color: var(--black);
 }
-
 html {
   scroll-behavior: smooth;
 }
