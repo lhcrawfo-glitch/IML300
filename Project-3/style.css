@@ -243,28 +243,6 @@ footer a:hover {
   transform: rotate(-2deg) translateY(-3px);
 }
 
-/* ---------- Floating back-to-top button ---------- */
-
-#back-to-top {
-  position: fixed;
-  right: 24px;
-  bottom: 24px;
-  z-index: 100;
-  font-family: var(--font-display);
-  font-size: 1.1rem;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  color: var(--red-deeper);
-  background: var(--orange);
-  border: 3px solid var(--white);
-  padding: 10px 16px;
-  cursor: pointer;
-  box-shadow: 4px 4px 0 var(--red-mid);
-  transform: rotate(-3deg) translateY(20px);
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.25s ease, transform 0.25s ease, background 0.15s ease;
-}
 
 #back-to-top.visible {
   opacity: 1;
