@@ -1,6 +1,5 @@
-/* ===== Street style: black background, white + orange text, marker/graffiti fonts ===== */
 
-/* Google Fonts (needs an internet connection; falls back to cursive if offline) */
+
 @import url("https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Permanent+Marker&display=swap");
 
 :root {
@@ -258,7 +257,48 @@ footer a:hover {
 html {
   scroll-behavior: smooth;
 }
+.top-bar {
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  display: flex;
+  align-items: stretch;
+  background: var(--red-deeper);
+}
 
+.top-bar .site-header {
+  position: static; 
+  flex: 1;
+}
+
+.sketch-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 16px 0 0;
+  background: var(--red-deeper);
+  border-bottom: 6px solid var(--orange);
+}
+
+#skateboard-sketch {
+  width: 170px;
+  height: 100px;
+  line-height: 0;
+  cursor: pointer;
+}
+
+
+@media (max-width: 700px) {
+  /* Not enough room in the corner, so center the board above the content */
+  .corner-sketch {
+    height: auto;
+    padding-top: 12px;
+  }
+  #skateboard-sketch {
+    position: static;
+    margin: 0 auto;
+  }
+}
 /* ---------- Small screens ---------- */
 
 @media (max-width: 600px) {
