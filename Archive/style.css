@@ -1,0 +1,75 @@
+:root {
+  --forest: #1f4d2b;
+  --cream: #f5eedc;
+  --cream-faint: rgba(245, 238, 220, 0.3);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 48px 24px;
+  background-color: var(--forest);
+  color: var(--cream);
+  font-family: "Century Schoolbook", "New Century Schoolbook", "TeX Gyre Schola", "C059", serif;
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+h1, h2, h3 {
+  line-height: 1.25;
+}
+
+h1 {
+  margin: 56px 0 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--cream-faint);
+  font-size: 1.9rem;
+}
+
+body > h1:first-child {
+  margin-top: 0;
+  font-size: 2.8rem;
+  text-align: center;
+}
+
+h2 {
+  margin-top: 48px;
+  font-size: 1.35rem;
+}
+
+h3 {
+  margin-top: 40px;
+  font-size: 1.2rem;
+}
+
+a {
+  color: var(--cream);
+  text-underline-offset: 4px;
+}
+
+a:hover,
+a:focus-visible {
+  background-color: var(--cream);
+  color: var(--forest);
+}
+
+footer {
+  margin-top: 56px;
+  padding-top: 16px;
+  border-top: 1px solid var(--cream-faint);
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 32px 16px;
+  }
+
+  body > h1:first-child {
+    font-size: 2.1rem;
+  }
+}
